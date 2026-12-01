@@ -208,7 +208,7 @@ jobs:
         run: cargo run --release --locked -p ob_tools --bin soak -- --quick --csv target/bench-soak.csv --markdown target/bench-soak.md
       - name: Upload benchmark reports
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: cpu-benchmark-reports
           path: |
@@ -242,7 +242,7 @@ jobs:
             --json target/load-gate.json --markdown target/load-gate.md
       - name: Upload load-gate report
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: load-gate-report
           path: |
@@ -273,7 +273,7 @@ jobs:
             --markdown target/reliability.md
       - name: Upload reliability report
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: reliability-report
           path: |
