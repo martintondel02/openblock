@@ -14,7 +14,7 @@ repository = "https://github.com/martintondel02/openblock"
 # docs/spec/02-engine-core.md. Internal path dependencies are listed below.
 [workspace.dependencies]
 glam = { version = "0.34", features = ["bytemuck"] }
-wgpu = "30"
+wgpu = "31"
 winit = "0.30"
 bytemuck = { version = "1", features = ["derive"] }
 pollster = "0.4"
